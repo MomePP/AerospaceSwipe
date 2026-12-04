@@ -10,8 +10,8 @@ dropped in `20ae143`).
    generated Info.plist; there is no other version string to update.
 2. **Tag and push**: `git tag -a vX.Y.Z`, `git push origin main`,
    `git push origin vX.Y.Z`.
-3. **Bump the tap formula** — `aerospace-swipe.rb` in
-   `MomePP/homebrew-formulae`, both `tag:` and `revision:` (the revision is the
+3. **Bump the tap formula** — `Formula/aerospace-swipe.rb` in
+   `MomePP/homebrew-tap`, both `tag:` and `revision:` (the revision is the
    commit the tag points at). Commit as `aerospace-swipe: bump to vX.Y.Z`.
 4. **Create the GitHub release** for the tag. No build artifacts are attached —
    the formula builds from source.
@@ -20,7 +20,7 @@ dropped in `20ae143`).
 
 ## Edit the tap in a separate clone
 
-Do **not** edit `/opt/homebrew/Library/Taps/momepp/homebrew-formulae` in place —
+Do **not** edit `/opt/homebrew/Library/Taps/momepp/homebrew-tap` in place —
 that is the live tap, and `brew update` can reset it. Clone the repo somewhere
 scratch, edit, commit, push, then `brew update` to pick it up.
 
