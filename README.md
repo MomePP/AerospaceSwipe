@@ -53,7 +53,7 @@ config file is optional and only needed if you want to change the default settin
 ## installation
 ### homebrew (recommended)
 ```bash
-brew tap momepp/formulae
+brew tap momepp/tap
 brew install aerospace-swipe        # stable, pinned to the latest tagged release
 # or: brew install --HEAD aerospace-swipe   # tracks the main branch instead
 
